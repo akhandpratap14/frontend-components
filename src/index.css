@@ -1,0 +1,200 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  color: black;
+}
+
+.app {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+  padding-left: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 10px;
+  color: green;
+  font-weight: 600;
+  font-size: 28px;
+  border-bottom: 1px solid black;
+  overflow: visible;
+}
+
+.header-right {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.main-drop-one {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.drop-one {
+  height: 300px;
+  width: 100px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 14px;
+  /* margin-top: 12px; */
+  position: absolute;
+  top: 100%;
+  left: 0;
+}
+
+.footer {
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+  padding-left: 10px;
+  align-items: center;
+  color: green;
+  font-weight: 600;
+  font-size: 28px;
+  border-top: 1px solid black;
+}
+
+/* Dashboard */
+.body {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+}
+
+.aside {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid black;
+}
+
+.content {
+  padding: 20px;
+}
+
+.list-container {
+  display: flex;
+  padding: 10px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid black;
+  padding: 10px;
+  border-radius: 12px;
+  overflow: scroll;
+  height: 400px;
+  width: 400px;
+}
+
+.member {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding-bottom: 10px;
+}
+
+.member-title {
+  width: 100px;
+}
+
+.member-status {
+  width: 200px;
+}
+
+.button {
+  margin: 10px;
+}
+
+/* ToDo */
+
+.todo-main-container {
+  flex: 1;
+  padding: 20px;
+}
+
+.todo-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: green;
+}
+
+.label {
+  margin-top: 10px;
+}
+
+.input {
+  margin-left: 10px;
+}
+
+.todo-submit {
+  margin-left: 10px;
+}
+
+.ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.todo-list-item {
+  list-style: disc;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+/* accordian */
+
+.accordian-main {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.accordian-container {
+  height: 500px;
+  width: 50%;
+  border: 1px solid black;
+  border-radius: 12px;
+  background-color: antiquewhite;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding: 24px;
+}
+
+.accordian-list-item {
+  width: 90%;
+  overflow: hidden;
+}
+
+.accordian-button {
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.accordian-content {
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  background-color: whitesmoke;
+}
